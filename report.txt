@@ -1,0 +1,28 @@
+1. Screenshort
+
+2. Suspicious thing : The email
+                                     Example : security@micros0ft-support.com
+
+3. Table : 
+
+     What You Found			Why it’s Suspicious
+
+Fake sender email                                 The address was not from the real company
+
+Link goes to bad website                     It said “microsoft.com” but links to “ https://jumpermainnet.xyz”
+
+Scary message                                       Says ”Your account will be locked!”
+
+Spelling mistakes                                   Says “Your account has been blocked”
+
+Link check results:
+
+     If you used VirusTotal or URLScan, show what they said about the link.
+     Summary : This website contacted 14 IPs in 3 countries across 12 domains to perform 62 HTTP transactions.
+     The main IP is 104.21.32.242, located in Ascension Island and belongs to CLOUDFLARENET, US. The main domain is jumpermainnet.xyz.
+     TLS certificate: Issued by WE1 on June 30th 2025. Valid for: 3 months.
+
+5. Header check results : 
+
+     If you used MxToolbox to check email headers, just say what you found(Example : “SPF failed- shows spoofing”)
+ The given page link: https://jumpermainnet.xyz/
